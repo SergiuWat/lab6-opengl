@@ -1,0 +1,21 @@
+﻿  Camera.cpp
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(18,27): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(19,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(20,28): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(21,27): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(22,29): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(23,28): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(88,14): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Camera.cpp(89,14): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  Input.cpp
+  Main.cpp
+  Scene.cpp
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Scene.cpp(45,70): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Scene.cpp(45,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Scene.cpp(45,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Scene.cpp(45,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Scene.cpp(47,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\GraphicsProgramming\Scene.cpp(47,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Vector3.cpp
+  Generating Code...
+  GraphicsProgramming.vcxproj -> C:\Users\drago\Desktop\graphics\lab6-opengl\GraphicsProgramming\Debug\GraphicsProgramming.exe
